@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "lehomies_multiverse",
+        "pack_format": 15,
+        "description": "Lehomies Assemble!",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

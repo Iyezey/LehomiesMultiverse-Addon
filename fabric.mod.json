@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Iyezey"
+    ],
+    "environment": "*",
+    "id": "lehomies_multiverse",
+    "version": "1.0.0",
+    "name": "Lehomies Multiverse",
+    "description": "Lehomies Assemble!",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
